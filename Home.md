@@ -1,4 +1,5 @@
 this re-upload is for archival purposes, please visit http://zwei.moe
+the most accurate saved version of the wiki are in: https://github.com/Maritoguionyo/dwc_network_server_emulator/tree/master/wikis
 
 Other languages: Bahasa Indonesia, Deutsch, Polski, Português do Brasil, Русский, 中文
 
