@@ -1,3 +1,5 @@
+this re-upload is for archival purposes, please visit http://zwei.moe
+
 Other languages: Bahasa Indonesia, Deutsch, Polski, Português do Brasil, Русский, 中文
 
 Public server available at 172.104.88.237
